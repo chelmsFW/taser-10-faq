@@ -1,0 +1,257 @@
+<!-- ============================================================
+     TASER 10 — BLOCK 3: FAQ + OBJECTION HANDLING / MIGRATION
+     Paste into an Introw rich-text / HTML component.
+     Inline styles only. No <style> block. No JavaScript. No external assets.
+
+     ALTERNATIVE: each "Q." below is a self-contained question/answer pair.
+     If you would rather use Introw's native accordion component, copy each
+     question as the accordion title and the paragraph beneath it as the body.
+
+     Sources: TASER 10 User Manual MMU0083 Rev E · TASER Weapons Dock
+     Installation Manual MMU0073 Rev L · TASER Energy Weapon Policy Playbook ·
+     TASER cleaning kit guide MPC0352 Rev C · Interposer bucket replacement
+     guide PC0383 Rev B · Training Bulletins 25.0-x and 26.0-x.
+     Internal test-environment identifiers, dock default credentials and
+     internal escalation paths have been deliberately omitted.
+     ============================================================ -->
+
+<div style="font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Arial,sans-serif;background:#101010;border:1px solid #262626;border-radius:12px;padding:0;overflow:hidden;color:#F5F5F5;max-width:1100px;">
+
+  <!-- Header -->
+  <div style="background:#000000;border-bottom:3px solid #FFD100;padding:22px 26px;">
+    <div style="font-size:11px;letter-spacing:2px;color:#FFD100;font-weight:700;text-transform:uppercase;margin:0 0 6px 0;">TASER 10 &middot; Partner enablement</div>
+    <div style="font-size:26px;font-weight:800;color:#FFFFFF;line-height:1.15;margin:0;">FAQs &amp; objection handling</div>
+    <div style="font-size:14px;color:#A3A3A3;margin:8px 0 0 0;">The questions agencies actually ask, and how to answer them from published Axon documentation.</div>
+  </div>
+
+  <!-- SECTION 1 -->
+  <div style="padding:24px 26px 4px 26px;">
+    <div style="background:#FFD100;color:#000000;display:inline-block;font-size:11px;letter-spacing:1.5px;font-weight:800;text-transform:uppercase;padding:4px 10px;border-radius:4px;margin:0 0 16px 0;">1 &middot; How TASER 10 differs from earlier platforms</div>
+
+    <div style="margin:0 0 18px 0;">
+      <div style="font-size:15px;font-weight:700;color:#FFD100;margin:0 0 6px 0;">Q. Why is there no warning arc or drive-stun on TASER 10?</div>
+      <div style="font-size:13px;color:#D4D4D4;line-height:1.7;">Because the delivered output is dramatically lower. TASER 10 delivers a loaded voltage of about <strong style="color:#F5F5F5;">768 V typical</strong> (653&ndash;883 V into a 600 &Omega; load), an order of magnitude below the nominal ~50,000 V figure quoted for earlier generations. That change removes both the visible arc and drive-stun as capabilities. The replacement is the <strong style="color:#F5F5F5;">Audible Warning Alert</strong> &mdash; a 96 dBA tone at 4 in paired with a flashlight strobe up to 1,000 lumens, used to warn and de-escalate. Note the constraint: the Warning Alert works pre-deployment only. Once cartridges are deployed the selector re-energises instead, and the alert is disabled in Stealth Mode.</div>
+    </div>
+
+    <div style="margin:0 0 18px 0;">
+      <div style="font-size:15px;font-weight:700;color:#FFD100;margin:0 0 6px 0;">Q. One probe per trigger pull &mdash; how does an officer get neuromuscular incapacitation?</div>
+      <div style="font-size:13px;color:#D4D4D4;line-height:1.7;">The officer builds their own spread. Each trigger pull fires one individually targeted probe, so a <strong style="color:#F5F5F5;">minimum of two trigger pulls</strong> is needed to create the potential for NMI. Axon guidance is to deploy the first two probes in rapid succession where practicable, then continually reassess before each additional probe. Probes should land at least <strong style="color:#F5F5F5;">12 in (30 cm) apart</strong> &mdash; tighter spreads reduce effectiveness. A ten-cartridge magazine gives ten independent opportunities to achieve a two-probe connection.</div>
+    </div>
+
+    <div style="margin:0 0 18px 0;">
+      <div style="font-size:15px;font-weight:700;color:#FFD100;margin:0 0 6px 0;">Q. Do probes still work through clothing?</div>
+      <div style="font-size:13px;color:#D4D4D4;line-height:1.7;">No. TASER 10 probes must make contact with <strong style="color:#F5F5F5;">skin</strong>. There is no arcing through clothing as on prior TASER platforms. This is a real change in target-selection habits and needs to be covered in transition training.</div>
+    </div>
+
+    <div style="margin:0 0 18px 0;">
+      <div style="font-size:15px;font-weight:700;color:#FFD100;margin:0 0 6px 0;">Q. How many subjects can one TASER 10 engage?</div>
+      <div style="font-size:13px;color:#D4D4D4;line-height:1.7;">Up to <strong style="color:#F5F5F5;">three subjects simultaneously</strong>, requiring a minimum of six connected probes. Up to eight probes can be energised at once across four electrical pathways. A fourth good connection drops the first subject; a fifth drops the second. Pulse rate is 22 PPS with two connected probes and 44 PPS with three or more.</div>
+    </div>
+
+    <div style="margin:0 0 4px 0;">
+      <div style="font-size:15px;font-weight:700;color:#FFD100;margin:0 0 6px 0;">Q. Can the cycle be stopped, and how long does it run?</div>
+      <div style="font-size:13px;color:#D4D4D4;line-height:1.7;">The default cycle is <strong style="color:#F5F5F5;">5 seconds</strong>, with an audible alert for the final 2 seconds. Each additional trigger pull adds 5 seconds. Moving the selector switch down to SAFE stops output at any time. Cycle control is an agency-configurable setting: Hard Stop at 5 s (default), Switch Override, or Disabled &mdash; this is a policy decision the agency needs to make before deployment.</div>
+    </div>
+  </div>
+
+  <!-- SECTION 2 -->
+  <div style="padding:24px 26px 4px 26px;border-top:1px solid #262626;margin-top:20px;">
+    <div style="background:#FFD100;color:#000000;display:inline-block;font-size:11px;letter-spacing:1.5px;font-weight:800;text-transform:uppercase;padding:4px 10px;border-radius:4px;margin:0 0 16px 0;">2 &middot; Dock, network &amp; what IT needs to approve</div>
+
+    <div style="margin:0 0 18px 0;">
+      <div style="font-size:15px;font-weight:700;color:#FFD100;margin:0 0 6px 0;">Q. What does the agency's IT team have to open up?</div>
+      <div style="font-size:13px;color:#D4D4D4;line-height:1.7;">Very little, and <strong style="color:#F5F5F5;">no inbound ports at all</strong> &mdash; every dock connection is outbound. This is usually the fastest objection to close.</div>
+      <table width="100%" cellpadding="0" cellspacing="0" style="border-collapse:collapse;font-size:13px;margin:12px 0 0 0;">
+        <tr style="background:#000000;">
+          <th align="left" style="padding:9px 12px;border:1px solid #2A2A2A;color:#FFD100;font-size:11px;letter-spacing:1px;text-transform:uppercase;">Port</th>
+          <th align="left" style="padding:9px 12px;border:1px solid #2A2A2A;color:#FFD100;font-size:11px;letter-spacing:1px;text-transform:uppercase;">Purpose</th>
+        </tr>
+        <tr style="background:#141414;"><td style="padding:9px 12px;border:1px solid #2A2A2A;color:#F5F5F5;font-weight:600;">443 / TCP</td><td style="padding:9px 12px;border:1px solid #2A2A2A;color:#F5F5F5;">Data upload to the agency Axon Evidence domain (256-bit SSL, 256-bit AES)</td></tr>
+        <tr style="background:#101010;"><td style="padding:9px 12px;border:1px solid #2A2A2A;color:#F5F5F5;font-weight:600;">53 / UDP</td><td style="padding:9px 12px;border:1px solid #2A2A2A;color:#F5F5F5;">DNS, if the agency uses external DNS servers</td></tr>
+        <tr style="background:#141414;"><td style="padding:9px 12px;border:1px solid #2A2A2A;color:#F5F5F5;font-weight:600;">80 / TCP</td><td style="padding:9px 12px;border:1px solid #2A2A2A;color:#F5F5F5;">Time synchronisation (default method). Can be moved to 443 instead via the &ldquo;Require SSL For Initial Time Check&rdquo; option, which needs no extra ports.</td></tr>
+        <tr style="background:#101010;"><td style="padding:9px 12px;border:1px solid #2A2A2A;color:#F5F5F5;font-weight:600;">ICMP</td><td style="padding:9px 12px;border:1px solid #2A2A2A;color:#F5F5F5;">Docks ping DNS and the gateway every 3&ndash;7 minutes to refresh status. The network must permit these.</td></tr>
+      </table>
+    </div>
+
+    <div style="margin:0 0 18px 0;">
+      <div style="font-size:15px;font-weight:700;color:#FFD100;margin:0 0 6px 0;">Q. What are the two IT gotchas that stall installs?</div>
+      <div style="font-size:13px;color:#D4D4D4;line-height:1.7;">
+        <strong style="color:#F5F5F5;">1. HTTP/HTTPS proxies are not supported.</strong> On a proxied network the dock's IP must be whitelisted, which usually means a static IP or &mdash; Axon's recommendation &mdash; a DHCP reservation.<br><br>
+        <strong style="color:#F5F5F5;">2. The dock's configuration IP is 10.10.1.1.</strong> If the agency already uses the 10.10.1.x range internally there will be a collision, so the dock's configuration address must be changed before it is first connected to the network. Raise this on the pre-install call, not on install day.
+      </div>
+    </div>
+
+    <div style="margin:0 0 18px 0;">
+      <div style="font-size:15px;font-weight:700;color:#FFD100;margin:0 0 6px 0;">Q. What has to be true before a dock can be registered?</div>
+      <div style="font-size:13px;color:#D4D4D4;line-height:1.7;">Someone must have <strong style="color:#F5F5F5;">accepted the Axon Evidence administrator invitation first</strong> &mdash; dock setup cannot complete otherwise. The registering user must be in the default Admin role or hold the Device Administration permission; if not, registration fails with error 10020. Registration generates security tokens and restarts the dock, which can take up to two minutes. Success looks like <strong style="color:#F5F5F5;">six green check marks</strong> on the Status page: IP, gateway, DNS, time server, HTTPS/443 and Evidence.com registration. Two more practical notes: the dock admin password <strong style="color:#F5F5F5;">cannot be reset</strong>, so it must be recorded when changed; and one multi-bay (six packs) plus one single-bay is the limit per dock core.</div>
+    </div>
+
+    <div style="margin:0 0 4px 0;">
+      <div style="font-size:15px;font-weight:700;color:#FFD100;margin:0 0 6px 0;">Q. A dock status page is showing an error &mdash; what does it map to?</div>
+      <table width="100%" cellpadding="0" cellspacing="0" style="border-collapse:collapse;font-size:13px;margin:10px 0 0 0;">
+        <tr style="background:#000000;">
+          <th align="left" style="padding:9px 12px;border:1px solid #2A2A2A;color:#FFD100;font-size:11px;letter-spacing:1px;text-transform:uppercase;">Message or code</th>
+          <th align="left" style="padding:9px 12px;border:1px solid #2A2A2A;color:#FFD100;font-size:11px;letter-spacing:1px;text-transform:uppercase;">Actual cause &amp; fix</th>
+        </tr>
+        <tr style="background:#141414;"><td style="padding:9px 12px;border:1px solid #2A2A2A;color:#F5F5F5;">Unable to locate a DNS server</td><td style="padding:9px 12px;border:1px solid #2A2A2A;color:#F5F5F5;">Port 53 blocked, or mistyped DNS addresses on a static config</td></tr>
+        <tr style="background:#101010;"><td style="padding:9px 12px;border:1px solid #2A2A2A;color:#F5F5F5;">Unable to communicate with a network time server</td><td style="padding:9px 12px;border:1px solid #2A2A2A;color:#F5F5F5;">Port 80 or 443 blocked</td></tr>
+        <tr style="background:#141414;"><td style="padding:9px 12px;border:1px solid #2A2A2A;color:#F5F5F5;">Unable to communicate over a secure (HTTPS) channel</td><td style="padding:9px 12px;border:1px solid #2A2A2A;color:#F5F5F5;">Port 443 blocked</td></tr>
+        <tr style="background:#101010;"><td style="padding:9px 12px;border:1px solid #2A2A2A;color:#F5F5F5;">Unable to obtain an IP address from your DHCP server</td><td style="padding:9px 12px;border:1px solid #2A2A2A;color:#F5F5F5;">Inactive network port, bad Ethernet cable, or the network requires a static IP</td></tr>
+        <tr style="background:#141414;"><td style="padding:9px 12px;border:1px solid #2A2A2A;color:#F5F5F5;">Unable to contact the default gateway</td><td style="padding:9px 12px;border:1px solid #2A2A2A;color:#F5F5F5;">Static IP entered incorrectly</td></tr>
+        <tr style="background:#101010;"><td style="padding:9px 12px;border:1px solid #2A2A2A;color:#F5F5F5;">100010</td><td style="padding:9px 12px;border:1px solid #2A2A2A;color:#F5F5F5;">Invalid credentials, or the domain does not match those credentials</td></tr>
+        <tr style="background:#141414;"><td style="padding:9px 12px;border:1px solid #2A2A2A;color:#F5F5F5;">100003 / Host Not Found</td><td style="padding:9px 12px;border:1px solid #2A2A2A;color:#F5F5F5;">Network issue or a misspelled Evidence.com sub-domain. On static IP, confirm two DNS entries are present.</td></tr>
+        <tr style="background:#101010;"><td style="padding:9px 12px;border:1px solid #2A2A2A;color:#F5F5F5;">100005</td><td style="padding:9px 12px;border:1px solid #2A2A2A;color:#F5F5F5;">Too many failed registration attempts &mdash; click Reset Registration, wait, retry</td></tr>
+        <tr style="background:#141414;"><td style="padding:9px 12px;border:1px solid #2A2A2A;color:#F5F5F5;">100006</td><td style="padding:9px 12px;border:1px solid #2A2A2A;color:#F5F5F5;">SSL handshake failed &mdash; verify sub-domain and Evidence.com credentials</td></tr>
+        <tr style="background:#101010;"><td style="padding:9px 12px;border:1px solid #2A2A2A;color:#F5F5F5;">1060 / Error: 1</td><td style="padding:9px 12px;border:1px solid #2A2A2A;color:#F5F5F5;">Evidence.com sub-domain typed incorrectly</td></tr>
+        <tr style="background:#141414;"><td style="padding:9px 12px;border:1px solid #2A2A2A;color:#F5F5F5;">10020</td><td style="padding:9px 12px;border:1px solid #2A2A2A;color:#F5F5F5;">Access denied &mdash; registering user lacks Admin role or Device Administration permission</td></tr>
+      </table>
+      <div style="font-size:12px;color:#A3A3A3;margin:10px 0 0 0;">If <em>every</em> pack in a dock blinks red, yellow or green, suspect network or service rather than hardware: check with IT, then the dock Status page, then Axon service announcements. If only one pack blinks, reseat it and wait two minutes, then test with a known-good pack.</div>
+    </div>
+  </div>
+
+  <!-- SECTION 3 -->
+  <div style="padding:24px 26px 4px 26px;border-top:1px solid #262626;margin-top:20px;">
+    <div style="background:#FFD100;color:#000000;display:inline-block;font-size:11px;letter-spacing:1.5px;font-weight:800;text-transform:uppercase;padding:4px 10px;border-radius:4px;margin:0 0 16px 0;">3 &middot; Reading the CID &mdash; common errors and fixes</div>
+
+    <table width="100%" cellpadding="0" cellspacing="0" style="border-collapse:collapse;font-size:13px;">
+      <tr style="background:#000000;">
+        <th align="left" style="padding:10px 12px;border:1px solid #2A2A2A;color:#FFD100;font-size:11px;letter-spacing:1px;text-transform:uppercase;">What the officer sees</th>
+        <th align="left" style="padding:10px 12px;border:1px solid #2A2A2A;color:#FFD100;font-size:11px;letter-spacing:1px;text-transform:uppercase;">What it means</th>
+        <th align="left" style="padding:10px 12px;border:1px solid #2A2A2A;color:#FFD100;font-size:11px;letter-spacing:1px;text-transform:uppercase;">What to do</th>
+      </tr>
+      <tr style="background:#141414;">
+        <td style="padding:10px 12px;border:1px solid #2A2A2A;color:#F5F5F5;">Trigger pulled, nothing fires</td>
+        <td style="padding:10px 12px;border:1px solid #2A2A2A;color:#F5F5F5;">Magazine has shifted forward, disconnecting cartridges from the pogo pins</td>
+        <td style="padding:10px 12px;border:1px solid #2A2A2A;color:#F5F5F5;">SAFE, pull back on the magazine sides to reseat, ARMED, re-aim. Be ready to transition to another force option.</td>
+      </tr>
+      <tr style="background:#101010;">
+        <td style="padding:10px 12px;border:1px solid #2A2A2A;color:#F5F5F5;">Red-outlined cartridge bar flashing</td>
+        <td style="padding:10px 12px;border:1px solid #2A2A2A;color:#F5F5F5;">Bad cartridge connection in a specific chamber</td>
+        <td style="padding:10px 12px;border:1px solid #2A2A2A;color:#F5F5F5;">Note the chamber number (CID reads chambers 1&ndash;10 left to right), inspect the interposer bucket. Debris &rarr; cleaning kit. Bent or damaged &rarr; interposer repair kit. Otherwise try a different cartridge in that chamber. If the error persists, RMA.</td>
+      </tr>
+      <tr style="background:#141414;">
+        <td style="padding:10px 12px;border:1px solid #2A2A2A;color:#F5F5F5;">Solid red block with a black X</td>
+        <td style="padding:10px 12px;border:1px solid #2A2A2A;color:#F5F5F5;">Critical fault</td>
+        <td style="padding:10px 12px;border:1px solid #2A2A2A;color:#F5F5F5;">Do not use. Repair or replace.</td>
+      </tr>
+      <tr style="background:#101010;">
+        <td style="padding:10px 12px;border:1px solid #2A2A2A;color:#F5F5F5;">Blinking battery icon with an X</td>
+        <td style="padding:10px 12px;border:1px solid #2A2A2A;color:#F5F5F5;">Battery pack not recognised</td>
+        <td style="padding:10px 12px;border:1px solid #2A2A2A;color:#F5F5F5;">Reinsert the pack, then try another pack. If it still fails, service the weapon.</td>
+      </tr>
+      <tr style="background:#141414;">
+        <td style="padding:10px 12px;border:1px solid #2A2A2A;color:#F5F5F5;">Red-outlined dock or car icon</td>
+        <td style="padding:10px 12px;border:1px solid #2A2A2A;color:#F5F5F5;">Battery pack has not been docked in 30 days</td>
+        <td style="padding:10px 12px;border:1px solid #2A2A2A;color:#F5F5F5;">Dock the pack, or swap in a recently docked one.</td>
+      </tr>
+      <tr style="background:#101010;">
+        <td style="padding:10px 12px;border:1px solid #2A2A2A;color:#F5F5F5;">Alternating yellow arrow + continuous beep, handle locked out</td>
+        <td style="padding:10px 12px;border:1px solid #2A2A2A;color:#F5F5F5;">Lanyard was pulled from the battery pack</td>
+        <td style="padding:10px 12px;border:1px solid #2A2A2A;color:#F5F5F5;">The pack must be docked to clear it. No field workaround.</td>
+      </tr>
+      <tr style="background:#141414;">
+        <td style="padding:10px 12px;border:1px solid #2A2A2A;color:#F5F5F5;">Function Test ends in a flashing red X</td>
+        <td style="padding:10px 12px;border:1px solid #2A2A2A;color:#F5F5F5;">Test failed</td>
+        <td style="padding:10px 12px;border:1px solid #2A2A2A;color:#F5F5F5;">Dock the battery until its LED is solid green, reinsert, repeat the test. If the X persists, escalate for service.</td>
+      </tr>
+      <tr style="background:#101010;">
+        <td style="padding:10px 12px;border:1px solid #2A2A2A;color:#F5F5F5;">Raw build strings on the CID (e.g. &ldquo;H1.5.39&rdquo;)</td>
+        <td style="padding:10px 12px;border:1px solid #2A2A2A;color:#F5F5F5;">Diagnostic display reached by repeatedly pressing the selector down</td>
+        <td style="padding:10px 12px;border:1px solid #2A2A2A;color:#F5F5F5;">Move the selector to ARMED, then back to SAFE. Nothing is wrong with the weapon.</td>
+      </tr>
+      <tr style="background:#141414;">
+        <td style="padding:10px 12px;border:1px solid #2A2A2A;color:#F5F5F5;">Blinking blue log sync error when the pack is docked</td>
+        <td style="padding:10px 12px;border:1px solid #2A2A2A;color:#F5F5F5;">Battery was pulled before sync finished &mdash; the CID goes blank before the weapon is actually ready</td>
+        <td style="padding:10px 12px;border:1px solid #2A2A2A;color:#F5F5F5;">Holster the weapon before removing the battery, or wait three minutes in SAFE. Best practice: remove the battery while the weapon is still holstered.</td>
+      </tr>
+    </table>
+
+    <div style="background:#1F1400;border-left:3px solid #FFD100;padding:11px 14px;margin:14px 0 0 0;font-size:12px;color:#F5F5F5;line-height:1.6;">
+      <strong style="color:#FFD100;">Cartridge bars are not fully reliable as a live/spent indicator.</strong> Solid = live, hollow outline = deployed but re-energisable, blank gap = spent. But conductive primer residue can make a spent cartridge read as live, so all spent cartridges must be physically removed.
+    </div>
+  </div>
+
+  <!-- SECTION 4 -->
+  <div style="padding:24px 26px 4px 26px;border-top:1px solid #262626;margin-top:20px;">
+    <div style="background:#FFD100;color:#000000;display:inline-block;font-size:11px;letter-spacing:1.5px;font-weight:800;text-transform:uppercase;padding:4px 10px;border-radius:4px;margin:0 0 16px 0;">4 &middot; Maintenance cadence &mdash; the consumables conversation</div>
+
+    <table width="100%" cellpadding="0" cellspacing="0" style="border-collapse:collapse;font-size:13px;">
+      <tr style="background:#000000;">
+        <th align="left" style="padding:10px 12px;border:1px solid #2A2A2A;color:#FFD100;font-size:11px;letter-spacing:1px;text-transform:uppercase;">Cadence</th>
+        <th align="left" style="padding:10px 12px;border:1px solid #2A2A2A;color:#FFD100;font-size:11px;letter-spacing:1px;text-transform:uppercase;">Task</th>
+      </tr>
+      <tr style="background:#141414;"><td style="padding:10px 12px;border:1px solid #2A2A2A;color:#F5F5F5;font-weight:600;white-space:nowrap;">Every shift</td><td style="padding:10px 12px;border:1px solid #2A2A2A;color:#F5F5F5;">Function test. Inspect the interposer/breech and the 20 firing pins; wipe loose debris with a lint-free cloth. If debris will not wipe off, or a pin is bent or stuck, do not field the weapon.</td></tr>
+      <tr style="background:#101010;"><td style="padding:10px 12px;border:1px solid #2A2A2A;color:#F5F5F5;font-weight:600;white-space:nowrap;">Every 30 days</td><td style="padding:10px 12px;border:1px solid #2A2A2A;color:#F5F5F5;">Dock every battery pack. The dock also resets the pack's real-time clock.</td></tr>
+      <tr style="background:#141414;"><td style="padding:10px 12px;border:1px solid #2A2A2A;color:#F5F5F5;font-weight:600;white-space:nowrap;">Every 90 days</td><td style="padding:10px 12px;border:1px solid #2A2A2A;color:#F5F5F5;">Dock-run battery capacity check (discharge and full recharge) &mdash; occupies a bay for 6&ndash;8 hours. Maintains pack health across its five-year life.</td></tr>
+      <tr style="background:#101010;"><td style="padding:10px 12px;border:1px solid #2A2A2A;color:#F5F5F5;font-weight:600;white-space:nowrap;">Every quarter</td><td style="padding:10px 12px;border:1px solid #2A2A2A;color:#F5F5F5;">Full data upload &mdash; and always before sending a weapon to Axon, since data can be lost during service.</td></tr>
+      <tr style="background:#141414;"><td style="padding:10px 12px;border:1px solid #2A2A2A;color:#F5F5F5;font-weight:600;white-space:nowrap;">Annually</td><td style="padding:10px 12px;border:1px solid #2A2A2A;color:#F5F5F5;">Full cleaning cycle with the TASER cleaning kit: exterior, battery contacts, and a 10-second brush pass across the firing pins with 70% isopropyl alcohol. Follow with a function test using live cartridges.</td></tr>
+      <tr style="background:#101010;"><td style="padding:10px 12px;border:1px solid #2A2A2A;color:#F5F5F5;font-weight:600;white-space:nowrap;">Every ~150 deployments</td><td style="padding:10px 12px;border:1px solid #2A2A2A;color:#F5F5F5;">Replace the interposer bucket. Also replace it whenever pogo pins stick, are blackened beyond cleaning, or the cover detaches. Torque-controlled procedure (0.25 Nm on install, 0.10 Nm final cross-pattern) &mdash; Axon recommends the agency armourer or TASER programme manager perform it.</td></tr>
+    </table>
+
+    <div style="background:#1F1400;border-left:3px solid #FFD100;padding:11px 14px;margin:14px 0 0 0;font-size:12px;color:#F5F5F5;line-height:1.6;">
+      <strong style="color:#FFD100;">Two things that will disable a weapon if done wrong.</strong> Never apply pressure to or bend the battery contacts while cleaning &mdash; angle the brush upward so alcohol cannot run into the battery compartment. And never insert foreign objects into cartridge bays. Dirt, deposits and small dents on firing pins are normal after many deployments; cleaning preserves integrity, it does not restore new condition.
+    </div>
+  </div>
+
+  <!-- SECTION 5 -->
+  <div style="padding:24px 26px 4px 26px;border-top:1px solid #262626;margin-top:20px;">
+    <div style="background:#FFD100;color:#000000;display:inline-block;font-size:11px;letter-spacing:1.5px;font-weight:800;text-transform:uppercase;padding:4px 10px;border-radius:4px;margin:0 0 16px 0;">5 &middot; Data, logging &amp; Axon Evidence</div>
+
+    <div style="margin:0 0 18px 0;">
+      <div style="font-size:15px;font-weight:700;color:#FFD100;margin:0 0 6px 0;">Q. What does the TASER 10 actually record?</div>
+      <div style="font-size:13px;color:#D4D4D4;line-height:1.7;">Considerably more than legacy platforms. Every selector position change, magazine load and unload, trigger pull, discharge start, which cartridges deployed and in what sequence, Function Test entry, raise/lower motion events, sleep and Stealth mode, Warning Alert start/stop/extend, new battery insertion, firmware updates, agency settings changes, and holster/unholster events. Also captured: firmware version, cartridge count, <strong style="color:#F5F5F5;">estimated probe travel distance and time</strong>, and per-pulse data rendered as pulse graphs in Axon Evidence. Agencies need to decide who owns the download and how per-probe data enters their reporting.</div>
+    </div>
+
+    <div style="margin:0 0 4px 0;">
+      <div style="font-size:15px;font-weight:700;color:#FFD100;margin:0 0 6px 0;">Q. Why did an agency's logs not appear in Axon Evidence?</div>
+      <div style="font-size:13px;color:#D4D4D4;line-height:1.7;">Almost always the sync step. On firmware 1.7.39, log sync runs only when the weapon is <strong style="color:#F5F5F5;">holstered</strong> or when <strong style="color:#F5F5F5;">Function Test Mode</strong> is run. With an Axon-approved magnetic holster it starts on holstering; without one, FTM must be run. Sync is ready roughly 12 seconds after holstering, and the first sync after inserting a new pack can take up to 15 minutes. If the pack is pulled mid-sync, expect a blinking blue error when it is docked.</div>
+    </div>
+  </div>
+
+  <!-- SECTION 6 -->
+  <div style="padding:24px 26px 4px 26px;border-top:1px solid #262626;margin-top:20px;">
+    <div style="background:#FFD100;color:#000000;display:inline-block;font-size:11px;letter-spacing:1.5px;font-weight:800;text-transform:uppercase;padding:4px 10px;border-radius:4px;margin:0 0 16px 0;">6 &middot; Migrating from X26P or X2 &mdash; talking points</div>
+
+    <div style="font-size:13px;color:#A3A3A3;line-height:1.7;margin:0 0 16px 0;">Use these to structure a transition conversation. Each item is a real operational change, not a feature claim.</div>
+
+    <table width="100%" cellpadding="0" cellspacing="0" style="border-collapse:collapse;font-size:13px;">
+      <tr style="background:#000000;">
+        <th align="left" style="padding:10px 12px;border:1px solid #2A2A2A;color:#FFD100;font-size:11px;letter-spacing:1px;text-transform:uppercase;" width="18%">Area</th>
+        <th align="left" style="padding:10px 12px;border:1px solid #2A2A2A;color:#FFD100;font-size:11px;letter-spacing:1px;text-transform:uppercase;">What actually changes</th>
+      </tr>
+      <tr style="background:#141414;">
+        <td style="padding:10px 12px;border:1px solid #2A2A2A;color:#FFD100;font-weight:700;vertical-align:top;">Tactics</td>
+        <td style="padding:10px 12px;border:1px solid #2A2A2A;color:#F5F5F5;">The arc and drive-stun are gone; the Audible Warning Alert replaces them, pre-deployment only. Officers build their own probe spread across a minimum of two trigger pulls instead of receiving a fixed two-probe deployment angle. Probes must hit skin. Ten shots instead of one or two, out to 45 ft, against up to three subjects.</td>
+      </tr>
+      <tr style="background:#101010;">
+        <td style="padding:10px 12px;border:1px solid #2A2A2A;color:#FFD100;font-weight:700;vertical-align:top;">Training</td>
+        <td style="padding:10px 12px;border:1px solid #2A2A2A;color:#F5F5F5;">Retrain around the rapid first two probes plus reassessment before each additional one &mdash; every trigger pull still needs its own justification. The function test is now a selector press-hold with a pass/fail CID readout, not a legacy spark test. New CID literacy requirement covering cartridge bar states, error icons and sync progress. New low-ready discipline, since the LASER auto-activates when the weapon is raised from 60&ndash;90&deg; down to horizontal.</td>
+      </tr>
+      <tr style="background:#141414;">
+        <td style="padding:10px 12px;border:1px solid #2A2A2A;color:#FFD100;font-weight:700;vertical-align:top;">Policy</td>
+        <td style="padding:10px 12px;border:1px solid #2A2A2A;color:#F5F5F5;">Axon explicitly recommends reviewing existing energy-weapon policy against three changes: the ten-probe magazine, individually targeted probes, and the removal of the arc in favour of the audible warning. Documentation policy must accommodate per-probe records. A cycle-control decision is required (Hard Stop, Switch Override, or Disabled). Targeting zones, risk-avoidance populations, medical monitoring and exposure-minimisation guidance all carry over unchanged.</td>
+      </tr>
+      <tr style="background:#101010;">
+        <td style="padding:10px 12px;border:1px solid #2A2A2A;color:#FFD100;font-weight:700;vertical-align:top;">IT &amp; logistics</td>
+        <td style="padding:10px 12px;border:1px solid #2A2A2A;color:#F5F5F5;">A TASER 7 agency needs <strong>no new dock hardware</strong> &mdash; docking modules are shared &mdash; but older T7 battery packs need a firmware update before use on TASER 10. Firewall ask is small and outbound-only. Sequence the Axon Evidence admin invitation before the install visit. Watch the proxy and 10.10.1.x constraints.</td>
+      </tr>
+      <tr style="background:#141414;">
+        <td style="padding:10px 12px;border:1px solid #2A2A2A;color:#FFD100;font-weight:700;vertical-align:top;">New cost lines</td>
+        <td style="padding:10px 12px;border:1px solid #2A2A2A;color:#F5F5F5;">Two consumables with no X26P or X2 analogue: interposer bucket replacement at roughly 150 deployments (torque-controlled, armourer-level), and a 20-firing-pin cleaning surface versus two-pin bays on X2. Budget the kits and designate an armourer. Battery planning also shifts &mdash; about 250 five-second pulls per rechargeable charge versus about 1,200 on the non-rechargeable TS1006, with a 90-day dock-run capacity check consuming bay time.</td>
+      </tr>
+      <tr style="background:#101010;">
+        <td style="padding:10px 12px;border:1px solid #2A2A2A;color:#FFD100;font-weight:700;vertical-align:top;">Water handling</td>
+        <td style="padding:10px 12px;border:1px solid #2A2A2A;color:#F5F5F5;">TASER 10 is IP67 rated &mdash; but <strong>only</strong> with all ten cartridges loaded and both magazine and battery pack seated. Never immerse. Brief rain exposure is a dry-and-function-test procedure; submersion means pulling the weapon from service, a minimum 24-hour air dry with no heat, and replacing both battery and weapon if contacts have corroded.</td>
+      </tr>
+    </table>
+  </div>
+
+  <!-- Footer -->
+  <div style="background:#000000;border-top:1px solid #2A2A2A;padding:16px 26px;margin-top:22px;">
+    <div style="font-size:11px;color:#737373;line-height:1.7;">
+      Sources: TASER 10 User Manual MMU0083 Rev E &middot; TASER Weapons Dock Installation Manual MMU0073 Rev L (Oct 2025) &middot; TASER Energy Weapon Policy Playbook &middot; TASER Cleaning Kit Guide MPC0352 Rev C &middot; Interposer Bucket Replacement Guide PC0383 Rev B &middot; TASER 10 Energy Weapon Specifications v2.0 &middot; Training Bulletins 25.0-1 through 26.0-2.<br>
+      This page summarises published Axon documentation for partner reference. It is not a substitute for the product manuals or agency policy. For technical escalation, contact Axon Technical Support.
+    </div>
+  </div>
+
+</div>
